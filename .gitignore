@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and outputs
+*.h5
+*.png
+*.jpg
+*.jpeg
+
+# Environments
+.env
+venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
+
+# Datasets (if they are in the directory)
+kaggle_3m/
+*.zip
+*.csv
